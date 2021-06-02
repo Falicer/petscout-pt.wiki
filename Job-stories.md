@@ -14,3 +14,8 @@
 * Gebruikers kunnen mensen die hen lastig vallen blokkeren.
 * Gebruikers moeten kunnen matchen met andere gebruikers.
 * Gebruikers moeten kunnen praten met andere gebruikers en misschien zelfs een groep chat kunnen joinen met gebruikers.
+
+# De job story die we gaan uitwerken
+* _**When I open the app, I want to see pet owners with the same pet near my area, So I can if possible set up a meet up with our pets so they can play.**_
+we hebben voor deze gekozen omdat
+
