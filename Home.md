@@ -5,7 +5,7 @@ In deze wiki kun je zien wat voor onderzoek wij hebben gedaan, en hoe wij ons co
 
 
 **We werken individueel aan een topic, dit zijn de topics:**
-## Raekwon - topic 1
+## Raekwon - #15 implement real-time data with socket.io
 Hier tekst
 ## Marlene - topic 2
 Hier tekst
