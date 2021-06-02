@@ -1,7 +1,7 @@
 ##  [Home](https://github.com/Falicer/didactic-lamp)
 
 ## Design
-* [Job stories](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
+* [Job stories](https://github.com/Falicer/petscout-pt/wiki/Job-stories)
 * [Wireframes](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
 * [Mockup & Design](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
 
