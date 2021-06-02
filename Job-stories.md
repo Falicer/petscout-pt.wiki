@@ -17,5 +17,6 @@
 
 # De job story die we gaan uitwerken
 * _**When I open the app, I want to see pet owners with the same pet near my area, So I can if possible set up a meet up with our pets so they can play.**_
+
 we hebben voor deze gekozen omdat
 
