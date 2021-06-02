@@ -10,5 +10,5 @@ Hier tekst
 ## Marlene - topic 2
 Hier tekst
 ## Remco   - topic 3
-Hier tekst 123
+Hier tekst
 
