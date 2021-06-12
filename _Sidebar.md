@@ -7,7 +7,7 @@
 
 ## Features
 * [Account maken & Inloggen](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [-](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
+* [Fetch a public external API from the server and render that data](https://github.com/cmda-bt/pt-course-20-21/wiki/api)
 * [-](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 
 ## Code standards
