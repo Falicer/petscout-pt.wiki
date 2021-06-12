@@ -7,7 +7,7 @@
 
 ## Features
 * [Account maken & Inloggen](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [matching](https://github.com/cmda-bt/pt-course-20-21/wiki/matching)
+* [matching](https://github.com/Falicer/petscout-pt/wiki/matching)
 * [-](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 
 ## Code standards
