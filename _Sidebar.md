@@ -7,7 +7,7 @@
 
 ## Features
 * [Account maken & Inloggen](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Fetch a public external API from the server and render that data](https://github.com/cmda-bt/pt-course-20-21/wiki/api)
+* [matching](https://github.com/cmda-bt/pt-course-20-21/wiki/matching)
 * [-](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 
 ## Code standards
@@ -19,6 +19,6 @@
 * [NPM packages](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
 
 ## Topics 
-* [-](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
+* [Fetch a public external API from the server and render that data](https://github.com/cmda-bt/pt-course-20-21/wiki/topicapi)
 * [-](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
 * [-](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
