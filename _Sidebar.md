@@ -17,6 +17,7 @@
 * [Database](https://github.com/Falicer/petscout-pt/wiki/Database)
 * [Template](https://github.com/Falicer/petscout-pt/wiki/Template)
 * [NPM packages](https://github.com/Falicer/petscout-pt/wiki/packages)
+* [Extensions](https://github.com/Falicer/petscout-pt/wiki/Extensions)
 
 ## Topics 
 * [Fetch a public external API from the server and render that data](https://github.com/Falicer/petscout-pt/wiki/topicapi)
