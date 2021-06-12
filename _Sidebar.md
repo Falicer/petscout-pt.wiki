@@ -11,7 +11,7 @@
 * [-](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 
 ## Code standards
-* [Code standards](https://github.com/Falicer/petscout-pt/wiki/standards)
+* [Code standards](https://github.com/Falicer/petscout-pt/wiki/Coding-Standards)
 
 ## Technology
 * [Database](https://github.com/Falicer/petscout-pt/wiki/Database)
