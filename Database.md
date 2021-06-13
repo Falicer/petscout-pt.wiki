@@ -1,5 +1,5 @@
 ## MongoDB
-[![MongoDB](https://nakedsecurity.sophos.com/wp-content/uploads/sites/2/2017/01/mongodb.png?w=775)](https://heroku.com/)  
+[![MongoDB](https://nakedsecurity.sophos.com/wp-content/uploads/sites/2/2017/01/mongodb.png?w=775)](https://www.mongodb.com/)  
 For Petscout we use MongoDB as our database we connect with it by using the NPM package [Mongoose](https://www.npmjs.com/package/mongoose), because it is a cross-platform document-oriented database program. Making your first database was free which was a nice option for us and the javascript query usage that's possible was also a nice addition which blended well with our template engine.
 
 ### Database Collection
