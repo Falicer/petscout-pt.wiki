@@ -24,6 +24,7 @@ Heroku runs pretty automatic once you got it installed but just to be sure put i
 ```
 This will let it run the server with nodemen.
 
+### Done by Raekwon Gerold
 ### Sources
 * [Heroku Documentation](https://devcenter.heroku.com/)
 * [Short video about Node.js and Heroku](https://www.youtube.com/watch?v=MxfxiR8TVNU)
