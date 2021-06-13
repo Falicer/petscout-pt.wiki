@@ -23,3 +23,6 @@ now when you load up the page it will now show up as
 ```
 Julias is a nice person.
 ```
+
+### Sources
+[Handlebars guide](https://handlebarsjs.com/guide/)
