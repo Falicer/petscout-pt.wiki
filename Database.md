@@ -16,6 +16,38 @@ Using mongodb+srv://[database_user]:[database_pw]@[database_name].ftuuw.mongodb.
 For the network acces we made it so that everyone can acces it, security wise this is bad, but since this database does not have any personal data it's mostly safe.
 ![Network Acces](https://i.gyazo.com/9ef9a1377b59a3ffc8daeb41d65a0676.png)
 
+### In the code
+In the code you call mongoose like this:
+```
+const mongoose = require('mongoose')`
+// You call up the schematics like so
+const userSchema = require('../schema/user.schema')
+const User = mongoose.model('users', userSchema)
+```
+You can now for example load in the users like this:
+```
+const getUsers = async () => {
+  const data = await User.find().lean()
+  return data
+}
+```
+Or save data from a form into the database like this:
+```
+// Maak een user variable aan met het model.
+let newUser = new User({
+  username: req.body.username,
+  email: req.body.email,
+  password: req.body.password,
+  pet: req.body.petChoice,
+  acces: "user"
+})
+// Sla het op, check als er een error is en return deze indien geval is.
+newUser.save((err) => {
+  console.log(`saved ${newUser}`)
+  if(err) return console.log(err)
+})
+```
+
 ### Sources
 * [MongoDB Starter Guide](https://docs.mongodb.com/guides/)
 * [Mongoose Guide](https://mongoosejs.com/docs/guide.html)
