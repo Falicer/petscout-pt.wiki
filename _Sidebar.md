@@ -19,5 +19,5 @@
 
 ## Topics 
 * [Fetch a public external API from the server and render that data](https://github.com/Falicer/petscout-pt/wiki/topicapi)
-* [Deployment of the app](https://github.com/Falicer/petscout-pt/wiki/App-Deployment)
+* [App Deployment](https://github.com/Falicer/petscout-pt/wiki/App-Deployment)
 * [-](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
