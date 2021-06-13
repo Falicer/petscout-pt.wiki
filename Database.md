@@ -15,3 +15,7 @@ Using mongodb+srv://[database_user]:[database_pw]@[database_name].ftuuw.mongodb.
 ### Network Acces
 For the network acces we made it so that everyone can acces it, security wise this is bad, but since this database does not have any personal data it's mostly safe.
 ![Network Acces](https://i.gyazo.com/9ef9a1377b59a3ffc8daeb41d65a0676.png)
+
+### Sources
+[MongoDB Starter Guide](https://docs.mongodb.com/guides/)
+[Mongoose Guide](https://mongoosejs.com/docs/guide.html)
