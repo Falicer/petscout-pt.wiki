@@ -1,10 +1,10 @@
 # Welkom bij de wiki van Petscout!
 
-Wij zijn Cesar, Marlene, Raekwon en Remco en wij hebben de applicatie "Petscout" gemaakt.
+Wij zijn Cesar, Raekwon en Remco en wij hebben de applicatie "Petscout" gemaakt.
 In deze wiki kun je zien wat voor onderzoek wij hebben gedaan, en hoe wij ons concept bedacht hebben.
 
 
-**We werken individueel aan een topic, dit zijn de topics:**
+**We werken individueel aan topics, dit zijn de topics:**
 Cesar van Hardeveld | Raekwon Gerold | Remco van Bruggen
 ------------ | ------------- | -------------
 [Fetch a public external API from the server and render that data](https://github.com/Falicer/petscout-pt/wiki/topicapi) | [App deployment](https://github.com/Falicer/petscout-pt/wiki/App-Deployment) | [Passport.js](https://github.com/Falicer/petscout-pt/wiki/Passport.js)
