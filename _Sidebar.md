@@ -1,5 +1,3 @@
-##  [Home](https://github.com/Falicer/didactic-lamp)
-
 ## Design
 * [Job stories](https://github.com/Falicer/petscout-pt/wiki/Job-stories)
 * [Wireframes](https://github.com/Falicer/petscout-pt/wiki/Wireframes)
