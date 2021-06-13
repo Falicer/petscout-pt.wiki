@@ -16,7 +16,7 @@
 ## Technology
 * [Database](https://github.com/Falicer/petscout-pt/wiki/Database)
 * [Template](https://github.com/Falicer/petscout-pt/wiki/Template)
-* [NPM packages](https://github.com/Falicer/petscout-pt/wiki/packages)
+* [NPM packages](https://github.com/Falicer/petscout-pt/wiki/NPM-Packages)
 * [Extensions](https://github.com/Falicer/petscout-pt/wiki/Extensions)
 
 ## Topics 
