@@ -1,5 +1,5 @@
 ## Packages
-Packages planned to be used for the project.
+Packages used in the project:
 ### Dependencies
 * [body-parser](https://www.npmjs.com/package/body-parser)
 * [dotenv](https://www.npmjs.com/package/dotenv)
