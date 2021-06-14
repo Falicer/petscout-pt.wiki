@@ -1,5 +1,6 @@
 ## Backend Topic: Implement Continuous Integration (deployment)
 [![Heroku](https://camo.githubusercontent.com/065f065d12a6ba6b2cfcff767aaafd438a7ed5ae615e3ac39051c022cebaa698/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f6865726f6b752d312e737667)](https://www.heroku.com/)  
+### Why Heroku?
 For the deployment of Petscout we used Heroku, this was recommended by one of the "student-assistants" since it was easy to use and free. We tried it and we haven't changed ever since.
 
 ### Heroku Setup
