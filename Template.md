@@ -10,17 +10,17 @@ For Petscout we use the templating engine handlebars, handlebars helps you build
 Can be used in editors without a terminal but you would need a terminal program for optimal useage.
 
 For example when you're building a page or partial you can use
-```
+```js
 <p>{{firstName}} is a nice person.</p>
 ```
 In your html page, then when you put give that variable an value for example when rendering a page for example /logged-in you can do:
-```
+```js
 return res.render('logged-in', {
     firstName: 'Julias'
   })
 ```
 now when you load up the page it will now show up as
-```
+```js
 Julias is a nice person.
 ```
 
