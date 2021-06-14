@@ -13,7 +13,7 @@ VS Code uses js-beautify internally, but it lacks the ability to modify the styl
 Beautify is a almost a standard extension for every developer/programmer, it keeps your code clean and nice looking with just a shortcut and it saves you a lot of time doing so yourself. Using this extension makes your code easily editable in a work environment where multiple people can work on multiple pieces of code.
 
 ### Source
-[Beautify Github](https://github.com/HookyQR/VSCodeBeautify)
+* [Beautify Github](https://github.com/HookyQR/VSCodeBeautify)
 
 ## Color Picker
 [![VS Marketplace](https://vsmarketplacebadge.apphb.com/version-short/anseki.vscode-color.svg)](https://marketplace.visualstudio.com/items?itemName=anseki.vscode-color) [![installs](https://vsmarketplacebadge.apphb.com/installs-short/anseki.vscode-color.svg)](https://marketplace.visualstudio.com/items?itemName=anseki.vscode-color) [![GitHub issues](https://img.shields.io/github/issues/anseki/vscode-color.svg)](https://github.com/anseki/vscode-color/issues) [![David](https://img.shields.io/david/anseki/vscode-color.svg)](package.json) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE-MIT)
@@ -21,7 +21,7 @@ Beautify is a almost a standard extension for every developer/programmer, it kee
 Helper with GUI to generate color codes such as CSS color notations.  
 And, a command [`Convert Color`](#convert-color) to change the color notation.
 
-A dialog box is shown by pressing `Alt + C P` keys or command `Pick Color`. If a cursor is positioned on a string that is color notation at that time, that string is selected as target for editing.
+A dialog box is shown by pressing `Alt + C P` keys or command `Pick Color`. If a cursor is positioned on a string that is color notation at that time, that string is selected as target for editing.  
 ![Color picker gif](https://github.com/anseki/vscode-color/raw/master/s-01.gif)
 
 
@@ -29,7 +29,7 @@ A dialog box is shown by pressing `Alt + C P` keys or command `Pick Color`. If a
 This is mostly for convenience, instead of going to a site with a color picker you got one right there in your editor. Saves time, takes less work. Do you need to know more?
 
 ### Source
-[Color Picker extension VSCode](https://github.com/anseki/vscode-color)
+* [Color Picker extension VSCode](https://github.com/anseki/vscode-color)
 
 ## Colorize
 [![codebeat badge](https://codebeat.co/badges/aec222e1-64ae-4360-a849-d077040694ca)](https://codebeat.co/projects/github-com-kamikillerto-vscode-colorize)
@@ -51,8 +51,7 @@ This extension  your styles files looking for colors and generate a colored back
 Colorize is a nice extension combined with Color Picker, after choosing the color you can always see what the color looks like in the code.
 
 ### Sources & Recommendations
-[Colorize extension github](https://github.com/KamiKillertO/vscode-colorize)
-Recommended by: Victor Boucher
+* [Colorize extension github](https://github.com/KamiKillertO/vscode-colorize)  
 
 ## ESLint
 [![Build Status](https://dev.azure.com/ms/vscode-eslint/_apis/build/status/Microsoft.vscode-eslint)](https://dev.azure.com/ms/vscode-eslint/_build/latest?definitionId=18)
@@ -63,7 +62,7 @@ Integrates [ESLint](http://eslint.org/) into VS Code. If you are new to ESLint c
 ESLint is always usefull to have, it checks your code for errors and gives suggestions how to fix it. It's used by beginner and veteran coders, so why wouldn't you use it?
 
 ### Sources
-[ESLint github](https://github.com/Microsoft/vscode-eslint)
+* [ESLint github](https://github.com/Microsoft/vscode-eslint)
 
 ## VSIcons
 [![Version](https://vsmarketplacebadge.apphb.com/version/vscode-icons-team.vscode-icons.svg)](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)
@@ -94,5 +93,5 @@ Bring icons to your [Visual Studio Code](https://code.visualstudio.com/) (**mini
 It's mostly just for the aesthetics, if you like nice colorful icons that also kinda indicates the file property, then VSIcons is an extension you don't wanna miss.
 
 ### Sources
-[VSIcons github](https://github.com/vscode-icons/vscode-icons)
+* [VSIcons github](https://github.com/vscode-icons/vscode-icons)  
 Recommended by: Friends and Teachers.
