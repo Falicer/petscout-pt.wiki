@@ -19,3 +19,22 @@ const findUsersDog = async (req, res) => {
   return data
 }
 ```
+
+Here we start with the const that filters dogs and start an `async` function. after this we make a new const called data that awaits the user info and filters it on only users that own dogs. After this if we were to console.log the data we would see all the dog owners `console.logged`. 
+
+Now we need to make the specific dog matching URL and we send a router.get to '/matches-dog' here: 
+```js
+//Filter op dog pagina
+router.get('/matches-dog', async (req, res) => {
+  // Await getUsers() omdat je anders een promise terug krijgt.
+  // console.log(await getUsers())
+  return res.render('matches-dog', {
+    users: await findUsersDog(),
+    layout: 'index',
+    css1: 'styles/main.css',
+    css2:'styles/home.css'
+  })
+})
+```
+
+Basically, the code we use for this page is the exact same as the other pages. the only difference is that we wont give them the info of all the users but only the dog owning users using `users: await fundUsersDog` 
