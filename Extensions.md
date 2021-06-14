@@ -94,4 +94,3 @@ It's mostly just for the aesthetics, if you like nice colorful icons that also k
 
 ### Sources
 * [VSIcons github](https://github.com/vscode-icons/vscode-icons)  
-Recommended by: Friends and Teachers.
