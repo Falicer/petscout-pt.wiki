@@ -17,10 +17,10 @@ Heroku would need some config variables for example if you wanna connect to your
 
 ### Heroku in code
 Heroku runs pretty automatic once you got it installed but just to be sure put in a script in package.js so it auto runs when it deploys for example:
-```
+```js
 "scripts": {
         "dev": "nodemon server.js"
-    },
+    }
 ```
 This will let it run the server with nodemen.
 
