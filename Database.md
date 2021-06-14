@@ -18,21 +18,21 @@ For the network acces we made it so that everyone can acces it, security wise th
 
 ### In the code
 In the code you call mongoose like this:
-```
+```js
 const mongoose = require('mongoose')`
 // You call up the schematics like so
 const userSchema = require('../schema/user.schema')
 const User = mongoose.model('users', userSchema)
 ```
 You can now for example load in the users like this:
-```
+```js
 const getUsers = async () => {
   const data = await User.find().lean()
   return data
 }
 ```
 Or save data from a form into the database like this:
-```
+```js
 // Maak een user variable aan met het model.
 let newUser = new User({
   username: req.body.username,
