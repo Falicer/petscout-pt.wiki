@@ -17,5 +17,5 @@
 # De job story die we gaan uitwerken
 * _**When I open the app, I want to see pet owners with the same pet and I wanna be able to chat with them in a chatroom.**_
 
-We chose for this job story because it would look fun to make a pet based matching app where owners can chat in a chatroom with fellow pet owners.
+We chose for this job story because it would look fun to make a pet based matching app where owners can chat in a chatroom with fellow pet owners and/or enthusiasts.
 
