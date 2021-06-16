@@ -21,3 +21,4 @@
 🐸 [Fetch a public external API from the server and render that data](https://github.com/Falicer/petscout-pt/wiki/Fetch-external-API)  
 🔛 [App Deployment](https://github.com/Falicer/petscout-pt/wiki/App-Deployment)  
 💭 [real-time data with socket.io](https://github.com/Falicer/petscout-pt/wiki/Socket.io)  
+💬 [Passport user authentication](https://github.com/Falicer/petscout-pt/wiki/Passport.js)
