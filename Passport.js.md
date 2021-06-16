@@ -54,6 +54,7 @@ passport.deserializeUser(function(id, done) {
     done(err, user);
   });
 });
+```
 
 ### Source
 * [Passport Guide](http://www.passportjs.org/docs/configure/)  
