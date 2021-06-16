@@ -29,3 +29,4 @@ This will let it run the server with nodemen.
 ### Sources
 * [Heroku Documentation](https://devcenter.heroku.com/)
 * [Short video about Node.js and Heroku](https://www.youtube.com/watch?v=MxfxiR8TVNU)
+* Student assistants
