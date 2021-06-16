@@ -37,3 +37,23 @@ Since now we only checked for the email. We havent checked if the password is co
             .catch(err => console.log(err));
         })
     );
+```
+Afterwards you'll want to serialize and deserialize the user. 
+
+_In a typical web application, the credentials used to authenticate a user will only be transmitted during the login request. If authentication succeeds, a session will be established and maintained via a cookie set in the user's browser._
+
+_Each subsequent request will not contain credentials, but rather the unique cookie that identifies the session. In order to support login sessions, Passport will serialize and deserialize user instances to and from the session._
+
+```
+passport.serializeUser(function(user, done) {
+  done(null, user.id);
+});
+
+passport.deserializeUser(function(id, done) {
+  User.findById(id, function(err, user) {
+    done(err, user);
+  });
+});
+
+### Source
+* [Passport Guide](http://www.passportjs.org/docs/configure/)  
